@@ -1,2 +1,6 @@
 # MOQL-MAC
 Multi-objective Q-learning framework for energy and delay optimization in wireless IoT MAC networks.
+This is a project which is made as an simulation for our research paper which we made as part of course work of Data Communications course, it was really insightful and new learning for us, as python wasn't my primary programming language, there was a lot of learning involved in this project for me!
+So, This research work is basically for IoT devices which are mainly battery based, and the network policy which is being used at the MAC layer in most of the devices now a days is CSMA/CA, which is not the best option according to us, so we implemented a new kinda algorithm which uses Q Learning to store the states (battery level, queue occupency, channel quality and interference level), based on that it does a O(1) lookup on the Q table, so basically all the states, which action is the best the needs to be performed is already stored (Offline training), so that was about the practical implementation part...
+It's still not the best way, as there are still more improvements to it like using Deep Q Learning and other Reinforcement Learning frameworks..
+This is what we have worked on!
